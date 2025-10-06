@@ -1,0 +1,36 @@
+# 🔐 개인 키 / 환경변수
+.env
+client_secret.json
+token.json
+token.pickle
+
+# 🔊 결과물 / 빌드 산출물
+out/
+__pycache__/
+*.pyc
+*.pyo
+
+# 🖼️ 임시 리소스
+*.mp3
+*.wav
+*.mp4
+*.mov
+*.srt
+*.png
+*.jpg
+*.jpeg
+*.gif
+assets/bg/*
+
+# 🧠 가상환경
+venv/
+.env/
+*.log
+
+# ⚙️ 시스템 파일
+.DS_Store
+Thumbs.db
+
+venv/
+__pycache__/
+*.pyc

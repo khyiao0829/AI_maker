@@ -1,0 +1,10 @@
+openai>=1.40.0
+python-dotenv
+moviepy==1.0.3
+pydub
+pysrt
+Pillow
+google-api-python-client
+google-auth-oauthlib
+google-auth
+requests
